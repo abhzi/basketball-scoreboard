@@ -1,5 +1,5 @@
 let homeScore = 0;
-let guestScore = 0;
+let awayScore = 0;
 
 function point1(){
     homeScore += 1;
@@ -17,23 +17,23 @@ function point3(){
 }
 
 function point4(){
-    guestScore += 1;
-    document.getElementById("guest-score").textContent = guestScore;
+    awayScore += 1;
+    document.getElementById("away-score").textContent = awayScore;
 }
 
 function point5(){
-    guestScore += 2;
-    document.getElementById("guest-score").textContent = guestScore;
+    awayScore += 2;
+    document.getElementById("away-score").textContent = awayScore;
 }
 
 function point6(){
-    guestScore += 3;
-    document.getElementById("guest-score").textContent = guestScore;
+    awayScore += 3;
+    document.getElementById("away-score").textContent = awayScore;
 }
 
 function resetScores() {
     homeScore = 0;
-    guestScore = 0;
+    awayScore = 0;
     document.getElementById("home-score").textContent = homeScore;
-    document.getElementById("guest-score").textContent = guestScore;
+    document.getElementById("away-score").textContent = awayScore;
 }   
